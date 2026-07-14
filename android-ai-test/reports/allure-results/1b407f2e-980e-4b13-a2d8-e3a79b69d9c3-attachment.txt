@@ -1,0 +1,4 @@
+ERROR    midscene_android:hybrid_agent.py:208 [AI] 分析失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+ERROR    midscene_android:hybrid_agent.py:208 [AI] 分析失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+ERROR    midscene_android:hybrid_agent.py:208 [AI] 分析失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+ERROR    midscene_android:hybrid_agent.py:208 [AI] 分析失败: 400 Client Error: Bad Request for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions

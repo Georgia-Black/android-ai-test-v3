@@ -1,0 +1,2 @@
+ERROR    midscene_android:device.py:37 adb 命令失败: adb shell input keyevent KEYCODE_HOME, 错误: adb.exe: no devices/emulators found
+ERROR    midscene_android:device.py:37 adb 命令失败: adb shell input keyevent KEYCODE_HOME, 错误: adb.exe: no devices/emulators found

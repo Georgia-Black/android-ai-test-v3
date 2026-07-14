@@ -1,0 +1,247 @@
+/* Android AI Test Report Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+.container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+
+/* 头部 */
+.header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.header h1 { font-size: 28px; margin-bottom: 10px; }
+.header .meta { opacity: 0.9; font-size: 14px; }
+
+/* 统计卡片 */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+.stat-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.2s;
+}
+.stat-card:hover { transform: translateY(-2px); }
+.stat-card .number {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.stat-card .label { color: #666; font-size: 14px; }
+.stat-card.pass { border-top: 4px solid #52c41a; }
+.stat-card.fail { border-top: 4px solid #f5222d; }
+.stat-card.total { border-top: 4px solid #1890ff; }
+.stat-card.duration { border-top: 4px solid #faad14; }
+.stat-card.pass .number { color: #52c41a; }
+.stat-card.fail .number { color: #f5222d; }
+.stat-card.total .number { color: #1890ff; }
+.stat-card.duration .number { color: #faad14; }
+
+/* 图表 */
+.chart-container {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.chart-container h2 { margin-bottom: 16px; font-size: 18px; }
+.progress-bar {
+    height: 30px;
+    background: #f0f0f0;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+}
+.progress-pass {
+    background: linear-gradient(90deg, #52c41a, #73d13d);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    transition: width 0.5s ease;
+}
+.progress-fail {
+    background: linear-gradient(90deg, #f5222d, #ff4d4f);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    transition: width 0.5s ease;
+}
+
+/* 模块统计 */
+.module-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+.module-table th, .module-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+.module-table th {
+    background: #fafafa;
+    font-weight: 600;
+    color: #666;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+.module-table tr:hover { background: #fafafa; }
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+.badge-pass { background: #f6ffed; color: #52c41a; border: 1px solid #b7eb8f; }
+.badge-fail { background: #fff1f0; color: #f5222d; border: 1px solid #ffa39e; }
+.badge-p0 { background: #fff1f0; color: #cf1322; }
+.badge-p1 { background: #fff7e6; color: #d46b08; }
+.badge-p2 { background: #e6f7ff; color: #096dd9; }
+
+/* 用例详情 */
+.cases-container {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.cases-container h2 { margin-bottom: 16px; font-size: 18px; }
+
+.case-item {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+.case-item:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.case-header {
+    padding: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fafafa;
+}
+.case-item.pass .case-header { background: #f6ffed; border-left: 4px solid #52c41a; }
+.case-item.fail .case-header { background: #fff1f0; border-left: 4px solid #f5222d; }
+.case-status {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+.case-status.pass { background: #52c41a; color: white; }
+.case-status.fail { background: #f5222d; color: white; }
+.case-title { flex: 1; font-weight: 500; }
+.case-meta { color: #999; font-size: 13px; }
+.case-duration { color: #666; font-size: 13px; }
+
+.case-details {
+    padding: 16px;
+    background: white;
+    display: none;
+}
+.case-details.active { display: block; }
+
+.step-list { margin-top: 12px; }
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #f0f0f0;
+}
+.step-number {
+    width: 24px;
+    height: 24px;
+    background: #e6f7ff;
+    color: #1890ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+.step-content { flex: 1; }
+.step-action { font-weight: 500; margin-bottom: 4px; }
+.step-target { color: #666; font-size: 13px; }
+.step-expected { color: #52c41a; font-size: 13px; margin-top: 4px; }
+
+.error-box {
+    background: #fff1f0;
+    border: 1px solid #ffa39e;
+    border-radius: 6px;
+    padding: 12px;
+    margin-top: 12px;
+    color: #cf1322;
+    font-family: monospace;
+    font-size: 13px;
+    white-space: pre-wrap;
+}
+
+/* 筛选 */
+.filter-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+.filter-btn {
+    padding: 6px 16px;
+    border: 1px solid #d9d9d9;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active {
+    background: #1890ff;
+    color: white;
+    border-color: #1890ff;
+}
+
+/* 页脚 */
+.footer {
+    text-align: center;
+    padding: 24px;
+    color: #999;
+    font-size: 13px;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .case-header { flex-wrap: wrap; }
+}

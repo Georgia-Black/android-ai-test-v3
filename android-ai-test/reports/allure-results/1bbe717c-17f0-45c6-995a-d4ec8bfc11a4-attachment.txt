@@ -1,0 +1,4 @@
+WARNING  midscene_android:hybrid_device.py:65 uiautomator2 连接失败: Can't find any android device/emulator，将使用纯 adb 模式
+ERROR    midscene_android:device.py:37 adb 命令失败: adb shell wm size, 错误: adb.exe: no devices/emulators found
+
+ERROR    midscene_android:hybrid_device.py:74 adb 连接失败: Command '['adb', 'shell', 'wm', 'size']' returned non-zero exit status 1.

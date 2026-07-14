@@ -1,0 +1,1 @@
+ERROR    midscene_android:hybrid_agent.py:318 断言失败: 当前是手机桌面
